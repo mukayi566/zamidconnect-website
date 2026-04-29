@@ -29,14 +29,8 @@ export default function DashboardPage() {
 
       {/* Top bar */}
       <header className="border-b border-white/5 px-6 py-4 flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <div className="w-8 h-8 bg-teal rounded-lg flex items-center justify-center">
-            <span className="text-navy font-black text-sm">Z</span>
-          </div>
-          <div>
-            <div className="text-white font-bold text-sm">ZamID Connect</div>
-            <div className="text-xs text-teal/70">Partner Dashboard</div>
-          </div>
+        <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigate('/')}>
+          <img src="/login-logo-mobile.png" alt="ZamID Logo" className="h-14 w-auto object-contain" />
         </div>
         <div className="flex items-center gap-4">
           <span className="badge-active text-xs px-3 py-1 rounded-full font-semibold">

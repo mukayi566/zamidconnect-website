@@ -239,7 +239,7 @@ export default function RegisterPage() {
                     <label className="block text-sm font-semibold text-blue-200/80 mb-2">{f.label}</label>
                     <div className="relative">
                       <span className="absolute left-3 top-1/2 -translate-y-1/2 text-blue-300/40">{f.icon}</span>
-                      <input type={f.type} value={(form as Record<string,string>)[f.key]}
+                      <input type={f.type} value={(form as any)[f.key]}
                         onChange={e => set(f.key, e.target.value)}
                         className="input-dark w-full pl-10 pr-4 py-3 rounded-xl text-sm"
                         placeholder={f.placeholder} required />

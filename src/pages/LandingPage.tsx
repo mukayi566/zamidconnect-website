@@ -61,14 +61,8 @@ function NavBar() {
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-navy/95 backdrop-blur-xl border-b border-teal/10' : ''}`}>
       <div className="flag-stripe" />
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <div className="w-9 h-9 bg-teal rounded-lg flex items-center justify-center">
-            <span className="text-navy font-black text-lg" style={{ fontFamily: 'DM Serif Display' }}>Z</span>
-          </div>
-          <div>
-            <div className="text-white font-bold text-sm" style={{ fontFamily: 'DM Serif Display' }}>ZamID Connect</div>
-            <div className="text-xs text-teal/70">Partner API Portal</div>
-          </div>
+        <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigate('/')}>
+          <img src="/login-logo-mobile.png" alt="ZamID Logo" className="h-14 w-auto object-contain" />
         </div>
 
         <div className="hidden md:flex items-center gap-8">
@@ -584,10 +578,7 @@ if (citizen.verified && citizen.status === 'active') {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <div className="w-7 h-7 bg-teal rounded-md flex items-center justify-center">
-                  <span className="text-navy font-black text-sm">Z</span>
-                </div>
-                <span className="text-white font-bold text-sm">ZamID Connect</span>
+                <img src="/login-logo-mobile.png" alt="ZamID Logo" className="h-10 w-auto object-contain" />
               </div>
               <p className="text-blue-300/40 text-xs leading-relaxed">
                 Zambia's Unified Digital Identity Platform. Built for the Republic of Zambia.
